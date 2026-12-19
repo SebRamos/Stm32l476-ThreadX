@@ -13,8 +13,16 @@ set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS OFF)
 
-add_library(firmware OBJECT
+add_executable(firmware
     src/main.cpp
+    startup/startup.s
+    startup/startup.cpp
+)
+
+target_link_options(firmware PRIVATE
+    ${ARM_CPU_FLAGS}
+    -nostdlib
+    -T${CMAKE_SOURCE_DIR}/linker/stm32l4.ld
 )
 
 target_compile_options(firmware PRIVATE

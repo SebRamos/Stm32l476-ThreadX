@@ -16,10 +16,6 @@ set(CMAKE_C_COMPILER_TARGET arm-none-eabi)
 set(CMAKE_CXX_COMPILER_TARGET arm-none-eabi)
 set(CMAKE_ASM_COMPILER_TARGET arm-none-eabi)
 
-# Use the installed ARM GNU toolchain for its runtime libraries & headers
-set(CMAKE_C_COMPILER_EXTERNAL_TOOLCHAIN /usr)
-set(CMAKE_CXX_COMPILER_EXTERNAL_TOOLCHAIN /usr)
-
 # STM32L464: ARM Cortex-M4, Thumb-2 Instruction Set, Single-Prevision FPU, Hard-Float ABI
 set(ARM_CPU_FLAGS 
     -mcpu=cortex-m4
