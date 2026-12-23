@@ -70,5 +70,9 @@ zero_bss:
 
     b zero_bss          // Iterate
 done_bss:
+    bl runGlobalConstructors
+    bl main
 
+halt:
+    b halt
     

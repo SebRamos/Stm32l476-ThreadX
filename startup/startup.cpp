@@ -6,7 +6,7 @@ extern "C"
     extern InitFunction  __init_array_end[];
 }
 
-void runGlobalConstructors()
+extern "C" void runGlobalConstructors()
 {
     for (InitFunction* function = __init_array_start; function != __init_array_end; ++function)
     {

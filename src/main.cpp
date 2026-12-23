@@ -16,8 +16,9 @@ class Driver
 };
 
 Driver imu(42);
+int speed = 31;
 
-int main()
+extern "C" int main()
 {
     volatile unsigned int result = imu.getValue();
 
